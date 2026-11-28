@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-27T19:41:34.083Z",
+  "updatedAt": "2026-11-28T18:26:52.401Z",
   "runs": [
     {
       "runId": 32397785518,
@@ -3486,6 +3486,74 @@
       "quality": "failed",
       "pagePath": "docs/economy/index.html",
       "url": "https://github.com/elbruno/weekly-ai-news-digest/actions/runs/45902383171"
+    },
+    {
+      "runId": 46059309092,
+      "timestamp": "2026-11-27T19:51:17Z",
+      "event": "schedule",
+      "workflow": "Daily Digest - Economy",
+      "variant": "economy",
+      "model": "gpt-5.4-mini",
+      "snapshotId": "2026-11-27-9a36554d3c92",
+      "promptVersion": "v1",
+      "aic": null,
+      "durationSeconds": 144,
+      "conclusion": "failure",
+      "published": false,
+      "quality": "failed",
+      "pagePath": "docs/economy/index.html",
+      "url": "https://github.com/elbruno/weekly-ai-news-digest/actions/runs/46059309092"
+    },
+    {
+      "runId": 46059306581,
+      "timestamp": "2026-11-27T19:51:38Z",
+      "event": "schedule",
+      "workflow": "Daily Digest - Control",
+      "variant": "control",
+      "model": "gpt-5.4",
+      "snapshotId": "2026-11-27-9a36554d3c92",
+      "promptVersion": "v1",
+      "aic": null,
+      "durationSeconds": 166,
+      "conclusion": "failure",
+      "published": false,
+      "quality": "failed",
+      "pagePath": "docs/index.html",
+      "url": "https://github.com/elbruno/weekly-ai-news-digest/actions/runs/46059306581"
+    },
+    {
+      "runId": 46072480841,
+      "timestamp": "2026-11-27T21:49:04Z",
+      "event": "workflow_dispatch",
+      "workflow": "Daily Digest - Control",
+      "variant": "control",
+      "model": "gpt-5.4",
+      "snapshotId": "2026-11-27-3b41c64d7143",
+      "promptVersion": "v1",
+      "aic": null,
+      "durationSeconds": 137,
+      "conclusion": "failure",
+      "published": false,
+      "quality": "failed",
+      "pagePath": "docs/index.html",
+      "url": "https://github.com/elbruno/weekly-ai-news-digest/actions/runs/46072480841"
+    },
+    {
+      "runId": 46072482690,
+      "timestamp": "2026-11-27T21:49:07Z",
+      "event": "workflow_dispatch",
+      "workflow": "Daily Digest - Economy",
+      "variant": "economy",
+      "model": "gpt-5.4-mini",
+      "snapshotId": "2026-11-27-3b41c64d7143",
+      "promptVersion": "v1",
+      "aic": null,
+      "durationSeconds": 139,
+      "conclusion": "failure",
+      "published": false,
+      "quality": "failed",
+      "pagePath": "docs/economy/index.html",
+      "url": "https://github.com/elbruno/weekly-ai-news-digest/actions/runs/46072482690"
     }
   ]
 }
